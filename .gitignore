@@ -1,0 +1,5 @@
+node_modules/
+ferramentas/frames/
+ferramentas/audio.wav
+ferramentas/video.mp4
+.env
